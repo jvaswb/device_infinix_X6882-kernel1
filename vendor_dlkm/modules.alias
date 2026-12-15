@@ -214,6 +214,7 @@ alias of:N*T*Cmediatek,mt6375-chg mt6375_charger
 alias of:N*T*Cmediatek,mt6375-chgC* mt6375_charger
 alias of:N*T*Cft8725,fhdp,dsi,vdo,txd,inx,120hz,x6837 ft8725_fhdp_dsi_vdo_txd_inx_120hz_x6837
 alias of:N*T*Cft8725,fhdp,dsi,vdo,txd,inx,120hz,x6837C* ft8725_fhdp_dsi_vdo_txd_inx_120hz_x6837
+alias net-pf-16-proto-16-family-nl80211 cfg80211
 alias of:N*T*Cmediatek,charger,pe4 mtk_pep40
 alias of:N*T*Cmediatek,charger,pe4C* mtk_pep40
 alias of:N*T*Cmediatek,mt6375-auxadc mt6375_auxadc

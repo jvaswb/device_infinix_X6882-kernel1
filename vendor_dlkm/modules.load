@@ -9,6 +9,7 @@ ccci_fsm_scp.ko
 ccci_md_all.ko
 ccci_util_lib.ko
 ccmni.ko
+cfg80211.ko
 charger_cooling.ko
 clkbuf.ko
 fhctl.ko
@@ -89,5 +90,6 @@ tinysys-scmi.ko
 tran-fp.ko
 trusted_mem.ko
 vdec-fmt.ko
+wlan_drv_gen4m_6789.ko
 wmt_chrdev_wifi.ko
 wmt_drv.ko
