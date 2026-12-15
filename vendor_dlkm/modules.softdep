@@ -1,3 +1,8 @@
 # Soft dependencies extracted from modules themselves.
+softdep mtk_afe_external post: mediatek-drm
+softdep clkbuf pre: mt6685-core
+softdep clkbuf pre: mt6687-core
+softdep clkbuf pre: mt6397
+softdep mtk_sec_heap pre: apusys
 softdep sspm_v3 pre: tinysys-scmi.ko
 softdep mali_kbase_mt6789 pre: memory_group_manager
